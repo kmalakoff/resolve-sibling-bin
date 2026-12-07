@@ -1,6 +1,6 @@
 {
   "name": "resolve-sibling-bin",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Resolve the bin path of a package installed next to yours, from its package.json",
   "keywords": [
     "bin",
