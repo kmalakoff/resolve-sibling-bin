@@ -1,0 +1,1 @@
+ignores: ["resolve-sibling-bin", "node-version-use", "ts-dev-stack"]

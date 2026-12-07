@@ -1,0 +1,63 @@
+{
+  "name": "resolve-sibling-bin",
+  "version": "0.0.0",
+  "description": "Resolve the bin path of a package installed next to yours, from its package.json",
+  "keywords": [
+    "bin",
+    "resolve",
+    "resolve-bin",
+    "sibling",
+    "package",
+    "executable",
+    "spawn",
+    "sync"
+  ],
+  "homepage": "https://github.com/kmalakoff/resolve-sibling-bin#readme",
+  "bugs": {
+    "url": "https://github.com/kmalakoff/resolve-sibling-bin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/kmalakoff/resolve-sibling-bin.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Kevin Malakoff",
+    "email": "kmalakoff@gmail.com",
+    "url": "https://github.com/kmalakoff"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "dist/cjs/index.js",
+  "source": "src/index.ts",
+  "types": "dist/cjs/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsds build",
+    "format": "tsds format",
+    "prepublishOnly": "tsds validate",
+    "test": "tsds test:node --no-timeouts",
+    "test:engines": "nvu engines tsds test:node --no-timeouts",
+    "version": "tsds version"
+  },
+  "devDependencies": {
+    "@types/mocha": "*",
+    "@types/node": "*",
+    "fs-remove-compat": "^1.0.0",
+    "mkdirp-classic": "^0.5.3",
+    "node-version-use": "*",
+    "ts-dev-stack": "*",
+    "tsds-config": "*"
+  },
+  "engines": {
+    "node": ">=0.8"
+  }
+}
